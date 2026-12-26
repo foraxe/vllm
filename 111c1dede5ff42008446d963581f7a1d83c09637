@@ -1,0 +1,31 @@
+REPRODUCE.md
+  s_83391f73ba1288::t_02fdee227dfb26 1-84
+direct.py
+  s_83391f73ba1288::t_770f293c962b85 1-249
+natural.csv
+  s_83391f73ba1288::t_3f2439f1baaa30 1-2049
+proxy.csv
+  s_83391f73ba1288::t_8485fc2978c310 1-6145
+proxy.py
+  s_83391f73ba1288::t_d0c9e3a8c06f4e 1-88
+serve.sh
+  s_83391f73ba1288::t_cc4d3176169d3b 1-26
+timing.csv
+  s_83391f73ba1288::t_5e2fa8cca99138 1-2049
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "111c1dede5ff42008446d963581f7a1d83c09637",
+  "prompts": {},
+  "sessions": {
+    "s_83391f73ba1288": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27dd5-9bd1-7f31-817d-a86295c7f886",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}
